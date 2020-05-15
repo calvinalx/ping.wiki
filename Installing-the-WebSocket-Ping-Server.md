@@ -9,7 +9,7 @@ This guide will show you how to install the WebSocket ping server, if you prefer
 
 ```bash
 git clone https://github.com/calvinalx/ping
-cd server/
+cd ping/server/
 node index.js
 ```
 
